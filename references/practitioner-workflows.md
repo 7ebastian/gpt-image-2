@@ -68,7 +68,7 @@ Choose 3 best frames from the 9-panel grid → upscale via Magnific (for realist
 
 ### Step 4 — Convert scene sheet to Seedance prompts
 
-Pass the scene sheet into a "Seedance 2.0 Prompt Director" GPT (or use seedance-master skill) → get 3 separate 15s clip prompts.
+Pass the scene sheet into a "Seedance 2.0 Prompt Director" GPT or equivalent video prompt tool → get 3 separate 15s clip prompts.
 
 ### Step 5 — Generate + edit
 

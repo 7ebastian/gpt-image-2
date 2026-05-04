@@ -1,7 +1,7 @@
 ---
 name: gpt-image-2
 description: >
-  Use when the user asks to generate or edit images with GPT Image 2 / ChatGPT Images 2.0 through Codex built-in image generation, including posters, brand kits, infographics, UI mockups, comic pages, thumbnails, magazine spreads, multilingual text rendering, storyboards, character sheets, reference-image composites, or bulk batches of 8/16/32/64 images via Codex app-server.
+  This skill should be used when the user asks to "generate images", "create a poster", "make a brand kit", "batch generate 64 images", "create an infographic", "generate a character sheet", "make a storyboard", or any image generation task using GPT Image 2 / ChatGPT Images 2.0 through Codex built-in image generation. Covers posters, brand kits, infographics, UI mockups, comic pages, thumbnails, magazine spreads, multilingual text rendering, storyboards, character sheets, reference-image composites, and bulk batches of 8/16/32/64 images via Codex app-server.
 metadata:
   openclaw:
     emoji: "🎨"
@@ -16,13 +16,13 @@ metadata:
 
 # GPT Image 2
 
-Use this skill for Codex built-in GPT Image 2 generation. Keep generation inside Codex with the app's native image tools and app-server batch runner.
+Generate and edit images with GPT Image 2 inside Codex. Keep generation inside the active session with the app's native image tools and app-server batch runner.
 
 ## Core Rule
 
-Use the built-in image generation capability in the active Codex session. For batches, use the bundled app-server runner instead of generating images one at a time.
+Generate images with the built-in image generation capability in the active Codex session. For batches, run the bundled app-server runner instead of generating images one at a time.
 
-If the user explicitly asks for high-resolution external generation or a provider-specific workflow, stop using this skill and switch to the dedicated provider skill for that request.
+If the user explicitly requests high-resolution external generation or a provider-specific workflow, stop using this skill and defer to the dedicated provider skill.
 
 ## Prompt Pattern
 
@@ -71,7 +71,7 @@ Workflow:
 Folder naming and placement:
 
 - Put the project folder where it naturally belongs in the current workspace. Prefer an existing project family or a direct root-level project folder over a generic wrapper.
-- Use lowercase kebab-case filesystem names: `edge-artifact-evals`, `editorial-range`, `swayyem-pr-explainer`.
+- Use lowercase kebab-case filesystem names: `edge-artifact-evals`, `editorial-range`, `brand-kit-v2`.
 - Do not add arbitrary parent folders such as `batches/`, `outputs/`, or `generated/` unless the workspace already uses that parent as a clear convention for this exact type of work.
 - Do not add date suffixes unless needed to distinguish repeated runs or the user asks for dated archives.
 - Keep smoke-test outputs in the same `images/`, `contact-sheet/`, and `admin/` folders as the full run; resume missing images instead of creating a separate smoke folder.
@@ -114,6 +114,6 @@ Stop and rework when:
 - Reference images are not labeled by index and role.
 - The prompt uses negative phrasing such as `no`, `not`, `without`, `avoid`, `exclude`, or `omit`; rewrite as positive desired-state descriptors.
 
-## Companion to seedance-master
+## Video Workflows
 
-For video workflows, generate stills, character sheets, location plates, or storyboard grids here first, then hand those artifacts to `seedance-master`.
+For video workflows, generate stills, character sheets, location plates, or storyboard grids here first, then hand those artifacts to a video generation skill or API (e.g., Seedance, Kling, fal.ai).

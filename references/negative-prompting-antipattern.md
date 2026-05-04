@@ -142,4 +142,4 @@ A clean prompt names only what should appear. It is shorter, denser, and more de
 
 ## Status
 
-Codified 2026-04-26 alongside the seedance-master sibling, after observing persistent VAE-decoder gridding on a maroon-scout video test that did *not* respond to an "avoid grid, no mesh, no halftone" anti-pattern block — almost certainly *worsened* by it. Same architectural mechanism applies to GPT Image 2: no `negative_prompt` param, CLIP encoder, attention-based diffusion. Default suffix and templates flipped to positive-only the same day.
+Codified 2026-04-26 after observing persistent VAE-decoder gridding on a video test that did *not* respond to an "avoid grid, no mesh, no halftone" anti-pattern block — almost certainly *worsened* by it. Same architectural mechanism applies to GPT Image 2: no `negative_prompt` param, CLIP encoder, attention-based diffusion. Default suffix and templates flipped to positive-only the same day.
